@@ -1,0 +1,24 @@
+:root {
+  --ink: #04070A; /* Ground of the product and most visuals */
+  --mint: #97FCB9; /* The brand: logo, dither ink, primary actions, mint grounds */
+  --green: #50D27B; /* Secondary: positive change, long, charts, a second dither ink */
+  --white: #FFFFFF; /* Text on ink */
+  --paper: #E9FBEF; /* Light ground for documents and the light mode */
+  --surface: #0B1115; /* Raised panels on ink */
+  --line: #1B242B; /* Borders and dividers on ink */
+  --muted: #7E8C86; /* Secondary text on ink */
+  --short: #FF6B6B; /* Negative change and short, market data only */
+  --font-sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --radius-s: 6px; --radius-m: 10px; --radius-l: 14px;
+  --text-display: 560 104px/1.0 var(--font-sans); --tracking-display: -0.03em;
+  --text-h1: 560 60px/1.05 var(--font-sans); --tracking-h1: -0.03em;
+  --text-h2: 560 42px/1.1 var(--font-sans); --tracking-h2: -0.025em;
+  --text-h3: 560 28px/1.2 var(--font-sans); --tracking-h3: -0.02em;
+  --text-lead: 400 22px/1.4 var(--font-sans); --tracking-lead: -0.01em;
+  --text-body: 400 16px/1.5 var(--font-sans); --tracking-body: 0em;
+  --text-label: 400 12px/1.4 var(--font-mono); --tracking-label: 0em;
+}
+h1, h2, h3, .display { font-stretch: 112%; font-weight: 560; }
+.label { font: var(--text-label); text-transform: uppercase; color: var(--muted); }
+.figures { font-variant-numeric: tabular-nums; letter-spacing: -0.04em; }

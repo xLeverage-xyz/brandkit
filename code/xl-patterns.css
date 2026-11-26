@@ -1,0 +1,57 @@
+/* xl-patterns.css · seamless blue-noise dither tiles (1 px dots). Paths are relative to this file. */
+[class*="dither-"] { background-repeat: repeat; background-size: 64px 64px; image-rendering: pixelated; }
+.dither-ink-on-mint-05 { background-image: url("../assets/Patterns/density/xl-density-05-ink-on-mint.png"); }
+.dither-ink-on-paper-05 { background-image: url("../assets/Patterns/density/xl-density-05-ink-on-paper.png"); }
+.dither-mint-on-ink-05 { background-image: url("../assets/Patterns/density/xl-density-05-mint-on-ink.png"); }
+.dither-green-on-ink-10 { background-image: url("../assets/Patterns/density/xl-density-10-green-on-ink.png"); }
+.dither-ink-on-mint-10 { background-image: url("../assets/Patterns/density/xl-density-10-ink-on-mint.png"); }
+.dither-ink-on-paper-10 { background-image: url("../assets/Patterns/density/xl-density-10-ink-on-paper.png"); }
+.dither-long-on-ink-10 { background-image: url("../assets/Patterns/density/xl-density-10-long-on-ink.png"); }
+.dither-mint-on-ink-10 { background-image: url("../assets/Patterns/density/xl-density-10-mint-on-ink.png"); }
+.dither-short-on-ink-10 { background-image: url("../assets/Patterns/density/xl-density-10-short-on-ink.png"); }
+.dither-white-on-ink-10 { background-image: url("../assets/Patterns/density/xl-density-10-white-on-ink.png"); }
+.dither-green-on-ink-20 { background-image: url("../assets/Patterns/density/xl-density-20-green-on-ink.png"); }
+.dither-ink-on-mint-20 { background-image: url("../assets/Patterns/density/xl-density-20-ink-on-mint.png"); }
+.dither-ink-on-paper-20 { background-image: url("../assets/Patterns/density/xl-density-20-ink-on-paper.png"); }
+.dither-long-on-ink-20 { background-image: url("../assets/Patterns/density/xl-density-20-long-on-ink.png"); }
+.dither-mint-on-ink-20 { background-image: url("../assets/Patterns/density/xl-density-20-mint-on-ink.png"); }
+.dither-short-on-ink-20 { background-image: url("../assets/Patterns/density/xl-density-20-short-on-ink.png"); }
+.dither-white-on-ink-20 { background-image: url("../assets/Patterns/density/xl-density-20-white-on-ink.png"); }
+.dither-green-on-ink-30 { background-image: url("../assets/Patterns/density/xl-density-30-green-on-ink.png"); }
+.dither-ink-on-mint-30 { background-image: url("../assets/Patterns/density/xl-density-30-ink-on-mint.png"); }
+.dither-ink-on-paper-30 { background-image: url("../assets/Patterns/density/xl-density-30-ink-on-paper.png"); }
+.dither-long-on-ink-30 { background-image: url("../assets/Patterns/density/xl-density-30-long-on-ink.png"); }
+.dither-mint-on-ink-30 { background-image: url("../assets/Patterns/density/xl-density-30-mint-on-ink.png"); }
+.dither-short-on-ink-30 { background-image: url("../assets/Patterns/density/xl-density-30-short-on-ink.png"); }
+.dither-white-on-ink-30 { background-image: url("../assets/Patterns/density/xl-density-30-white-on-ink.png"); }
+.dither-ink-on-mint-40 { background-image: url("../assets/Patterns/density/xl-density-40-ink-on-mint.png"); }
+.dither-ink-on-paper-40 { background-image: url("../assets/Patterns/density/xl-density-40-ink-on-paper.png"); }
+.dither-mint-on-ink-40 { background-image: url("../assets/Patterns/density/xl-density-40-mint-on-ink.png"); }
+.dither-green-on-ink-50 { background-image: url("../assets/Patterns/density/xl-density-50-green-on-ink.png"); }
+.dither-ink-on-mint-50 { background-image: url("../assets/Patterns/density/xl-density-50-ink-on-mint.png"); }
+.dither-ink-on-paper-50 { background-image: url("../assets/Patterns/density/xl-density-50-ink-on-paper.png"); }
+.dither-long-on-ink-50 { background-image: url("../assets/Patterns/density/xl-density-50-long-on-ink.png"); }
+.dither-mint-on-ink-50 { background-image: url("../assets/Patterns/density/xl-density-50-mint-on-ink.png"); }
+.dither-short-on-ink-50 { background-image: url("../assets/Patterns/density/xl-density-50-short-on-ink.png"); }
+.dither-white-on-ink-50 { background-image: url("../assets/Patterns/density/xl-density-50-white-on-ink.png"); }
+.dither-ink-on-mint-60 { background-image: url("../assets/Patterns/density/xl-density-60-ink-on-mint.png"); }
+.dither-ink-on-paper-60 { background-image: url("../assets/Patterns/density/xl-density-60-ink-on-paper.png"); }
+.dither-mint-on-ink-60 { background-image: url("../assets/Patterns/density/xl-density-60-mint-on-ink.png"); }
+.dither-ink-on-mint-70 { background-image: url("../assets/Patterns/density/xl-density-70-ink-on-mint.png"); }
+.dither-ink-on-paper-70 { background-image: url("../assets/Patterns/density/xl-density-70-ink-on-paper.png"); }
+.dither-mint-on-ink-70 { background-image: url("../assets/Patterns/density/xl-density-70-mint-on-ink.png"); }
+.dither-ink-on-mint-80 { background-image: url("../assets/Patterns/density/xl-density-80-ink-on-mint.png"); }
+.dither-ink-on-paper-80 { background-image: url("../assets/Patterns/density/xl-density-80-ink-on-paper.png"); }
+.dither-mint-on-ink-80 { background-image: url("../assets/Patterns/density/xl-density-80-mint-on-ink.png"); }
+.dither-ink-on-mint-90 { background-image: url("../assets/Patterns/density/xl-density-90-ink-on-mint.png"); }
+.dither-ink-on-paper-90 { background-image: url("../assets/Patterns/density/xl-density-90-ink-on-paper.png"); }
+.dither-mint-on-ink-90 { background-image: url("../assets/Patterns/density/xl-density-90-mint-on-ink.png"); }
+.dither-dissolve-down-ink-on-mint { background: url("../assets/Patterns/fades/xl-dissolve-down-ink-on-mint.png") repeat-x top / 64px 256px; image-rendering: pixelated; }
+.dither-dissolve-down-ink-on-paper { background: url("../assets/Patterns/fades/xl-dissolve-down-ink-on-paper.png") repeat-x top / 64px 256px; image-rendering: pixelated; }
+.dither-dissolve-down-mint-on-ink { background: url("../assets/Patterns/fades/xl-dissolve-down-mint-on-ink.png") repeat-x top / 64px 256px; image-rendering: pixelated; }
+.dither-fade-down-ink-on-mint { background: url("../assets/Patterns/fades/xl-fade-down-ink-on-mint.png") repeat-x top / 64px 256px; image-rendering: pixelated; }
+.dither-fade-down-ink-on-paper { background: url("../assets/Patterns/fades/xl-fade-down-ink-on-paper.png") repeat-x top / 64px 256px; image-rendering: pixelated; }
+.dither-fade-down-mint-on-ink { background: url("../assets/Patterns/fades/xl-fade-down-mint-on-ink.png") repeat-x top / 64px 256px; image-rendering: pixelated; }
+.dither-fade-up-ink-on-mint { background: url("../assets/Patterns/fades/xl-fade-up-ink-on-mint.png") repeat-x top / 64px 256px; image-rendering: pixelated; }
+.dither-fade-up-ink-on-paper { background: url("../assets/Patterns/fades/xl-fade-up-ink-on-paper.png") repeat-x top / 64px 256px; image-rendering: pixelated; }
+.dither-fade-up-mint-on-ink { background: url("../assets/Patterns/fades/xl-fade-up-mint-on-ink.png") repeat-x top / 64px 256px; image-rendering: pixelated; }
